@@ -266,3 +266,8 @@ h1, h2, h3 { margin: 0; }
 .hero-photo { position: absolute; z-index: 2; right: 8%; top: 9%; height: 82%; width: auto; aspect-ratio: 500 / 752; object-fit: cover; border: 6px solid var(--paper); box-shadow: 0 18px 40px rgba(30, 30, 42, 0.18); transform: rotate(2.5deg); transition: transform .6s cubic-bezier(.2,.8,.2,1); }
 .hero-art.is-timeline .hero-photo { transform: rotate(0deg) translateY(-2%); }
 @media (max-width: 700px) { .hero-photo { height: 88%; top: 6%; right: 50%; transform: translateX(50%) rotate(2.5deg); } }
+
+/* ---------- Switches ---------- */
+/* Index hover thumbnails: OFF. To turn them back on, delete the line below
+   (or wrap it in slash-star comment marks like these notes). */
+.pv { display: none !important; }
