@@ -33,18 +33,21 @@
     {
       "title": "Thaddeus Stevens",
       "client": "LampHouse",
+      "video": "https://vimeo.com/777391571",
       "featured": false,
       "hidden": false
     },
     {
       "title": "Method Sampling",
       "client": "Josh Nesmith",
+      "video": "https://vimeo.com/861864890/578738dc4a",
       "featured": false,
       "hidden": false
     },
     {
       "title": "Sally's Iron Mustangs",
       "client": "Reel Nation",
+      "video": "https://vimeo.com/1001696934",
       "featured": false,
       "hidden": false
     }
@@ -53,6 +56,7 @@
     {
       "title": "BetterHelp",
       "client": "LONG/DIVISION",
+      "video": "https://vimeo.com/876525046/3893579a7c",
       "featured": true,
       "hidden": false
     },
