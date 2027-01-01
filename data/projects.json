@@ -24,10 +24,10 @@
       "hidden": false
     },
     {
-      "title": "West Shore: Deliver Greatness",
+      "title": "West Shore \"Deliver Greatness\"",
       "client": "LampHouse",
       "video": "https://vimeo.com/853454916",
-      "featured": false,
+      "featured": true,
       "hidden": false
     },
     {
@@ -63,63 +63,70 @@
     {
       "title": "Hersheypark",
       "client": "Donovan Witmer",
+      "video": "https://vimeo.com/751041380",
       "featured": false,
       "hidden": false
     },
     {
       "title": "Michelob Ultra",
       "client": "The Looma Project",
+      "video": "https://vimeo.com/769711564/ead179836e",
       "featured": false,
       "hidden": false
     },
     {
       "title": "Terro",
       "client": "LampHouse",
+      "video": "https://vimeo.com/820759218",
       "featured": false,
       "hidden": false
     },
     {
       "title": "OSS Health",
       "client": "Wakeen & Company",
+      "video": "https://vimeo.com/1200491133",
       "featured": false,
       "hidden": false
     },
     {
       "title": "Milgard",
       "client": "LampHouse",
+      "video": "https://vimeo.com/1143853140",
       "featured": false,
       "hidden": false
     },
     {
       "title": "Camelback Resort",
       "client": "Aumen Film Co",
+      "video": "https://vimeo.com/768647152",
       "featured": false,
       "hidden": false
     },
     {
       "title": "Miter",
       "client": "LampHouse",
+      "video": "https://vimeo.com/1030811173",
       "featured": false,
       "hidden": false
     },
     {
-      "title": "West Shore Home",
+      "title": "West Shore Home \"Groundskeeper\"",
       "client": "LampHouse",
-      "thumbnail": "/images/West Shore - Deliver - FINAL ASSEMBLY - h264_00-02-42.625.jpg",
-      "video": "https://vimeo.com/853454916",
-      "featured": true,
-      "second_still": "/images/West Shore - Deliver - FINAL ASSEMBLY - h264_00-00-47.531.jpg",
+      "video": "https://vimeo.com/1119132715",
+      "featured": false,
       "hidden": false
     },
     {
       "title": "Paris Baguette",
       "client": "Donovan Witmer",
+      "video": "https://vimeo.com/1200505330",
       "featured": false,
       "hidden": false
     },
     {
       "title": "Big Ass Fans",
       "client": "Unrivaled",
+      "video": "https://vimeo.com/1076333150",
       "featured": false,
       "hidden": false
     }
