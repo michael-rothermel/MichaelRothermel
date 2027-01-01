@@ -271,3 +271,8 @@ h1, h2, h3 { margin: 0; }
 /* Index hover thumbnails: OFF. To turn them back on, delete the line below
    (or wrap it in slash-star comment marks like these notes). */
 .pv { display: none !important; }
+
+/* ---------- Contact: full width, no bars ---------- */
+.contact h2 { max-width: none; font-size: clamp(48px, 8vw, 112px); }
+.contact p { max-width: 640px; font-size: 21px; }
+.email { font-size: clamp(20px, 4vw, 48px); word-break: normal; }
