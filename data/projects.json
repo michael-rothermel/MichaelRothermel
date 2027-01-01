@@ -137,20 +137,6 @@
   ],
   "narrative": [
     {
-      "title": "On the Mountain",
-      "client": "ARC",
-      "status": "In festivals",
-      "featured": false,
-      "hidden": false
-    },
-    {
-      "title": "UNCAGED",
-      "client": "PERSP3CTIVE",
-      "status": "In festivals",
-      "featured": false,
-      "hidden": false
-    },
-    {
       "title": "The Stand",
       "client": "INGOMA",
       "video": "https://vimeo.com/685902487",
@@ -161,6 +147,20 @@
       "title": "UMURAGE",
       "client": "LampHouse",
       "video": "https://vimeo.com/531320172",
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "title": "On the Mountain",
+      "client": "ARC",
+      "status": "In festivals",
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "title": "UNCAGED",
+      "client": "PERSP3CTIVE",
+      "status": "In festivals",
       "featured": false,
       "hidden": false
     }
