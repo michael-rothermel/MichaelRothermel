@@ -9,7 +9,7 @@
       "hidden": false
     },
     {
-      "title": "Discover Lancaster",
+      "title": "Discover Lancaster: A Patchwork of Neighbors",
       "client": "LampHouse",
       "video": "https://vimeo.com/847084692",
       "credits": "Director: Josh Henry",
@@ -17,35 +17,35 @@
       "hidden": false
     },
     {
-      "title": "F&M College",
+      "title": "F&M College: We Do The Impossible",
       "client": "INGOMA",
       "video": "https://vimeo.com/834104484/fd8e62b274",
       "featured": false,
       "hidden": false
     },
     {
-      "title": "West Shore \"Deliver Greatness\"",
+      "title": "West Shore: Deliver Greatness",
       "client": "LampHouse",
       "video": "https://vimeo.com/853454916",
       "featured": true,
       "hidden": false
     },
     {
-      "title": "Thaddeus Stevens",
+      "title": "Thaddeus Stevens: We Build Everything",
       "client": "LampHouse",
       "video": "https://vimeo.com/777391571",
       "featured": false,
       "hidden": false
     },
     {
-      "title": "Method Sampling",
+      "title": "Method Sampling: How to Build the Future Together",
       "client": "Josh Nesmith",
       "video": "https://vimeo.com/861864890/578738dc4a",
       "featured": false,
       "hidden": false
     },
     {
-      "title": "Sally's Iron Mustangs",
+      "title": "Sally's Iron Mustangs (teaser)",
       "client": "Reel Nation",
       "video": "https://vimeo.com/1001696934",
       "featured": false,
@@ -54,28 +54,28 @@
   ],
   "commercial": [
     {
-      "title": "BetterHelp",
+      "title": "BetterHelp \"Breakthroughs\"",
       "client": "LONG/DIVISION",
       "video": "https://vimeo.com/876525046/3893579a7c",
       "featured": true,
       "hidden": false
     },
     {
-      "title": "Hersheypark",
+      "title": "Hersheypark \"Dark Nights\"",
       "client": "Donovan Witmer",
       "video": "https://vimeo.com/751041380",
       "featured": false,
       "hidden": false
     },
     {
-      "title": "Michelob Ultra",
+      "title": "Michelob Ultra \"I'm An Athlete\"",
       "client": "The Looma Project",
       "video": "https://vimeo.com/769711564/ead179836e",
       "featured": false,
       "hidden": false
     },
     {
-      "title": "Terro",
+      "title": "Terro \"Ants\"",
       "client": "LampHouse",
       "video": "https://vimeo.com/820759218",
       "featured": false,
@@ -103,7 +103,7 @@
       "hidden": false
     },
     {
-      "title": "Miter",
+      "title": "Miter \"GRIT\"",
       "client": "LampHouse",
       "video": "https://vimeo.com/1030811173",
       "featured": false,
@@ -149,12 +149,14 @@
     {
       "title": "The Stand",
       "client": "INGOMA",
+      "video": "https://vimeo.com/685902487",
       "featured": false,
       "hidden": false
     },
     {
       "title": "UMURAGE",
       "client": "LampHouse",
+      "video": "https://vimeo.com/531320172",
       "featured": false,
       "hidden": false
     }
